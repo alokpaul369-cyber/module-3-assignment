@@ -1,0 +1,12 @@
+let num1 = 10;
+let num2 = 5;
+let add = num1+num2;
+let sub = num1-num2;
+let multi = num1*num2;
+let divi = num1/num2;
+let modu = num1%num2;
+console.log("Addition:", add);
+console.log("Subtraction:", sub);
+console.log("Multiplicaton:", multi);
+console.log("Division:", divi);
+console.log("Modulus:", modu);
